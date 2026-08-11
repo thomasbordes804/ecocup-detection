@@ -1,0 +1,11 @@
+[project]
+name = "ecocup-detection-yolov5"
+version = "0.1.0"
+description = "ecocup-detection-yolov5"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "scikit-learn>=1.9.0",
+    "torch>=2.13.0",
+]

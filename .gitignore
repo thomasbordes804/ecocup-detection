@@ -1,0 +1,12 @@
+# Dataset (not distributed)
+train/
+test/
+dataset-main/
+
+# Upstream YOLOv5 clone — get it from https://github.com/ultralytics/yolov5
+yolov5/
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
